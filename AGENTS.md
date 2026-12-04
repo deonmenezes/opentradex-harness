@@ -63,7 +63,7 @@ src/                         Core harness
   ai/                        AI provider registry + adapters (Anthropic, Gemini, OpenAI-compat, CLIs)
   markets/                   Per-exchange connectors (Polymarket, Kalshi, Alpaca, Binance, etc.)
   gateway/                   HTTP + WebSocket + SSE server (:3210)
-  mcp/                       MCP bridge (TradingView etc.)
+  mcp/                       MCP bridge
   risk.ts                    Kelly sizing, daily-loss caps, kill switches
   config.ts                  Config load/save + live-mode lock
   onboard.ts                 Interactive first-run wizard
